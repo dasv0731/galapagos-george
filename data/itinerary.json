@@ -4,17 +4,27 @@
     "productionBaseUrl": "https://www.galapagosgeorge.com",
     "name": "M/V Galapagos George",
     "operator": "Go Galápagos",
-    "operatorUrl": "https://www.gogalapagos.com/",
-    "bookingUrl": "#book"
+    "operatorUrl": "https://gogalapagos.com/",
+    "bookingUrl": "../../dates-and-rates/"
   },
   "page": {
     "path": "/itineraries/8-day-western-galapagos-cruise/",
     "title": "8-Day Western Galápagos Cruise | M/V Galapagos George",
-    "metaDescription": "Sail 8 days through Isabela and Fernandina aboard M/V Galapagos George: penguins, flightless cormorants and expert naturalist guides. See the full itinerary.",
+    "metaDescription": "Sail 8 days through Isabela and Fernandina aboard M/V Galapagos George: penguins, flightless cormorants and expert naturalist guides. See the itinerary.",
     "h1": "8-Day Western Galápagos Cruise aboard M/V Galapagos George",
     "lead": "Eight days and seven nights through the youngest, wildest islands of the archipelago — Isabela and Fernandina — where Galápagos penguins, flightless cormorants and marine iguanas live side by side. All-inclusive expedition cruising for travelers who want comfort without giving up the real Galápagos.",
-    "heroImage": { "src": "assets/hero-isabela-volcano.svg", "alt": "M/V Galapagos George anchored off the volcanic coast of Isabela Island at sunset", "width": 1600, "height": 800 },
-    "routeImage": { "src": "assets/route-map-western.svg", "alt": "Route map of the 8-day western Galápagos itinerary from Baltra to Isabela, Fernandina, Santiago, Bartolomé and back to Baltra", "width": 800, "height": 600 },
+    "heroImage": {
+      "src": "assets/hero-isabela-volcano.svg",
+      "alt": "M/V Galapagos George anchored off the volcanic coast of Isabela Island at sunset",
+      "width": 1600,
+      "height": 800
+    },
+    "routeImage": {
+      "src": "assets/route-map-western.svg",
+      "alt": "Route map of the 8-day western Galápagos itinerary from Baltra to Isabela, Fernandina, Santiago, Bartolomé and back to Baltra",
+      "width": 800,
+      "height": 600
+    },
     "datePublished": "2026-12-04",
     "dateModified": "2026-12-04"
   },
@@ -27,79 +37,163 @@
     "priceFrom": 6450,
     "currency": "USD",
     "priceValidUntil": "2027-12-31",
-    "touristType": ["Wildlife enthusiasts", "Luxury travelers", "Nature photographers"]
+    "touristType": [
+      "Wildlife enthusiasts",
+      "Luxury travelers",
+      "Nature photographers"
+    ]
   },
   "days": [
     {
       "day": 1,
       "title": "Arrival at Baltra & Santa Cruz Highlands",
-      "islands": ["Baltra", "Santa Cruz"],
+      "islands": [
+        "Baltra",
+        "Santa Cruz"
+      ],
       "summary": "Fly from Quito or Guayaquil to Baltra, where our naturalist guides welcome you aboard. After lunch and the safety briefing, head up to the Santa Cruz highlands to walk among giant tortoises grazing in the wild.",
-      "activities": ["Walk", "Wildlife viewing"],
-      "wildlife": ["Giant tortoises", "Darwin's finches", "Vermilion flycatchers"],
+      "activities": [
+        "Walk",
+        "Wildlife viewing"
+      ],
+      "wildlife": [
+        "Giant tortoises",
+        "Darwin's finches",
+        "Vermilion flycatchers"
+      ],
       "level": "Easy"
     },
     {
       "day": 2,
       "title": "Isabela: Punta Moreno & Elizabeth Bay",
-      "islands": ["Isabela"],
+      "islands": [
+        "Isabela"
+      ],
       "summary": "Morning hike over black lava fields to brackish lagoons with flamingos at Punta Moreno. In the afternoon, a panga ride through the red mangroves of Elizabeth Bay to look for Galápagos penguins, sea turtles and rays.",
-      "activities": ["Hike", "Panga ride"],
-      "wildlife": ["Galápagos penguins", "Flamingos", "Green sea turtles"],
+      "activities": [
+        "Hike",
+        "Panga ride"
+      ],
+      "wildlife": [
+        "Galápagos penguins",
+        "Flamingos",
+        "Green sea turtles"
+      ],
       "level": "Moderate"
     },
     {
       "day": 3,
       "title": "Isabela: Urbina Bay & Tagus Cove",
-      "islands": ["Isabela"],
+      "islands": [
+        "Isabela"
+      ],
       "summary": "Wet landing at Urbina Bay, a coral reef uplifted from the sea in 1954, home to land iguanas and tortoises. After lunch, kayak or snorkel along Tagus Cove and hike up to Darwin Lake for views of the volcanoes.",
-      "activities": ["Hike", "Kayak", "Snorkel"],
-      "wildlife": ["Land iguanas", "Galápagos penguins", "Flightless cormorants"],
+      "activities": [
+        "Hike",
+        "Kayak",
+        "Snorkel"
+      ],
+      "wildlife": [
+        "Land iguanas",
+        "Galápagos penguins",
+        "Flightless cormorants"
+      ],
       "level": "Moderate"
     },
     {
       "day": 4,
       "title": "Fernandina: Punta Espinoza & Isabela: Vicente Roca Point",
-      "islands": ["Fernandina", "Isabela"],
+      "islands": [
+        "Fernandina",
+        "Isabela"
+      ],
       "summary": "Fernandina is one of the most pristine islands on Earth. Walk among the largest marine iguana colonies of the archipelago and nesting flightless cormorants. In the afternoon, snorkel the nutrient-rich waters of Vicente Roca Point.",
-      "activities": ["Walk", "Snorkel", "Panga ride"],
-      "wildlife": ["Marine iguanas", "Flightless cormorants", "Sea turtles"],
+      "activities": [
+        "Walk",
+        "Snorkel",
+        "Panga ride"
+      ],
+      "wildlife": [
+        "Marine iguanas",
+        "Flightless cormorants",
+        "Sea turtles"
+      ],
       "level": "Easy"
     },
     {
       "day": 5,
       "title": "Santiago: Puerto Egas & Espumilla Beach",
-      "islands": ["Santiago"],
+      "islands": [
+        "Santiago"
+      ],
       "summary": "Explore the black-sand shoreline of Puerto Egas and its tide pools and grottos, where fur sea lions rest in the shade. Afternoon at Espumilla Beach, a nesting site for sea turtles, followed by snorkeling.",
-      "activities": ["Walk", "Snorkel", "Beach"],
-      "wildlife": ["Galápagos fur sea lions", "Marine iguanas", "Oystercatchers"],
+      "activities": [
+        "Walk",
+        "Snorkel",
+        "Beach"
+      ],
+      "wildlife": [
+        "Galápagos fur sea lions",
+        "Marine iguanas",
+        "Oystercatchers"
+      ],
       "level": "Easy"
     },
     {
       "day": 6,
       "title": "Bartolomé & Sullivan Bay",
-      "islands": ["Bartolomé", "Santiago"],
+      "islands": [
+        "Bartolomé",
+        "Santiago"
+      ],
       "summary": "Climb the wooden boardwalk of Bartolomé at sunrise for the most photographed view of the Galápagos: Pinnacle Rock. Snorkel with penguins at its base, then walk across the young pahoehoe lava flows of Sullivan Bay.",
-      "activities": ["Hike", "Snorkel", "Walk"],
-      "wildlife": ["Galápagos penguins", "White-tipped reef sharks", "Lava lizards"],
+      "activities": [
+        "Hike",
+        "Snorkel",
+        "Walk"
+      ],
+      "wildlife": [
+        "Galápagos penguins",
+        "White-tipped reef sharks",
+        "Lava lizards"
+      ],
       "level": "Moderate"
     },
     {
       "day": 7,
       "title": "North Seymour & Santa Cruz: Dragon Hill",
-      "islands": ["North Seymour", "Santa Cruz"],
+      "islands": [
+        "North Seymour",
+        "Santa Cruz"
+      ],
       "summary": "North Seymour hosts one of the largest colonies of blue-footed boobies and magnificent frigatebirds in the islands. In the afternoon, follow the trail to Dragon Hill, a breeding area for land iguanas, before the farewell dinner.",
-      "activities": ["Walk", "Wildlife viewing"],
-      "wildlife": ["Blue-footed boobies", "Magnificent frigatebirds", "Land iguanas"],
+      "activities": [
+        "Walk",
+        "Wildlife viewing"
+      ],
+      "wildlife": [
+        "Blue-footed boobies",
+        "Magnificent frigatebirds",
+        "Land iguanas"
+      ],
       "level": "Easy"
     },
     {
       "day": 8,
       "title": "Black Turtle Cove & Departure from Baltra",
-      "islands": ["Santa Cruz", "Baltra"],
+      "islands": [
+        "Santa Cruz",
+        "Baltra"
+      ],
       "summary": "A final early-morning panga ride into the mangrove lagoon of Black Turtle Cove, a nursery for juvenile sharks, rays and sea turtles. Transfer to Baltra airport for your flight back to the mainland.",
-      "activities": ["Panga ride"],
-      "wildlife": ["Juvenile sharks", "Golden rays", "Sea turtles"],
+      "activities": [
+        "Panga ride"
+      ],
+      "wildlife": [
+        "Juvenile sharks",
+        "Golden rays",
+        "Sea turtles"
+      ],
       "level": "Easy"
     }
   ],

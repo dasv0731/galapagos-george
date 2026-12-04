@@ -1,4 +1,4 @@
-:root{--ink:#14232e;--sea:#0b5d7a;--sand:#f6f1e7;--accent:#e07a2f;--muted:#5b6b75;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6}
+:root{--ink:#14232e;--sea:#0b5d7a;--sand:#f6f1e7;--accent:#c2410c;--muted:#5b6b75;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6}
 *{box-sizing:border-box}body{margin:0;background:#fff}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--sea)}
@@ -21,7 +21,7 @@ h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin:.25rem 0 .75rem}
 section{margin-top:3rem}
 .route{margin:0 0 1.5rem}.route figcaption{font-size:.9rem;color:var(--muted)}
 .day-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
-.day-tabs button,.pager button{border:1px solid var(--sea);background:#fff;color:var(--sea);border-radius:999px;padding:.35rem .9rem;cursor:pointer;font:inherit}
+.day-tabs button,.pager button,button.all{border:1px solid var(--sea);background:#fff;color:var(--sea);border-radius:999px;padding:.35rem .9rem;cursor:pointer;font:inherit}
 .day-tabs button.active{background:var(--sea);color:#fff}
 .filters{border:0;padding:0;margin:0 0 .5rem;display:flex;gap:1rem;flex-wrap:wrap}
 .filters legend{font-weight:600;margin-bottom:.3rem}

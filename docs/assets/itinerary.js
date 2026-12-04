@@ -7,7 +7,8 @@
   var days = Array.prototype.slice.call(section.querySelectorAll('.day'));
   var controls = section.querySelector('.itinerary-controls');
   var pager = section.querySelector('.pager');
-  var tabs = Array.prototype.slice.call(section.querySelectorAll('.day-tabs button'));
+  var tabs = Array.prototype.slice.call(section.querySelectorAll('.day-tabs [role="tab"]'));
+  var allBtn = section.querySelector('button.all');
   var boxes = Array.prototype.slice.call(section.querySelectorAll('.filters input'));
   var status = section.querySelector('.filter-status');
   var current = 'all';
@@ -26,14 +27,16 @@
       b.classList.toggle('active', on);
     });
     pager.hidden = target === 'all';
-    if (updateHash && target !== 'all' && history.replaceState) {
-      history.replaceState(null, '', '#day-' + target);
+    if (allBtn) allBtn.hidden = target === 'all';
+    if (updateHash && history.replaceState) {
+      history.replaceState(null, '', target === 'all' ? location.pathname + location.search : '#day-' + target);
     }
   }
 
   tabs.forEach(function (b) {
     b.addEventListener('click', function () { show(b.getAttribute('data-target'), true); });
   });
+  if (allBtn) allBtn.addEventListener('click', function () { show('all', true); });
 
   pager.addEventListener('click', function (e) {
     var step = Number(e.target.getAttribute('data-step'));

@@ -16,7 +16,7 @@ const base = d.site.baseUrl;
 const pageUrl = base + d.page.path;
 const abs = (p) => `${base}/${p}`;
 const ids = {
-  org: `${base}/#organization`,
+  org: `${d.site.operatorUrl}#organization`,
   site: `${base}/#website`,
   ship: `${base}/#ship`,
   page: `${pageUrl}#webpage`,
@@ -106,6 +106,8 @@ export function buildJsonLd(data = d) {
         sku: 'GG-W8D',
         brand: { '@type': 'Brand', name: data.site.name },
         category: 'Galápagos expedition cruise',
+        mainEntityOfPage: { '@id': ids.page },
+        isRelatedTo: { '@id': ids.trip },
         offers: offer,
       },
       {
@@ -153,6 +155,7 @@ const html = `<!DOCTYPE html>
   <meta property="og:image" content="${abs('assets/og-western-galapagos.png')}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" as="image" href="../../${d.page.heroImage.src}" fetchpriority="high">
+  <link rel="icon" type="image/png" href="../../assets/logo.png">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
 ${JSON.stringify(buildJsonLd(), null, 2)}
@@ -193,7 +196,7 @@ ${JSON.stringify(buildJsonLd(), null, 2)}
           <li>Up to ${d.trip.guests} guests</li>
           <li>Embarks in ${esc(d.trip.departurePort)}</li>
         </ul>
-        <p><a class="btn" href="${d.site.bookingUrl}" id="book">Check 2027 departures</a></p>
+        <p><a class="btn" href="${d.site.bookingUrl}">Check 2027 departures</a></p>
         <p class="note">*Illustrative fare: M/V Galapagos George is a fictional ship created for a case study.</p>
       </div>
     </section>
@@ -207,8 +210,8 @@ ${JSON.stringify(buildJsonLd(), null, 2)}
       <div class="itinerary-controls" hidden>
         <div class="day-tabs" role="tablist" aria-label="Select a day">
 ${d.days.map((x) => `          <button type="button" role="tab" data-target="${x.day}" aria-controls="day-${x.day}">Day ${x.day}</button>`).join('\n')}
-          <button type="button" data-target="all" class="all">All days</button>
         </div>
+        <p><button type="button" data-target="all" class="all">Show all days</button></p>
         <fieldset class="filters">
           <legend>Highlight days with</legend>
 ${allActivities.map((a) => `          <label><input type="checkbox" value="${slug(a)}"> ${esc(a)}</label>`).join('\n')}
@@ -249,7 +252,8 @@ ${d.faq.map((f, i) => `      <div class="faq-item">
         <li><a href="../../the-ship/">Discover the M/V Galapagos George expedition ship</a></li>
         <li><a href="../">Compare all Galápagos cruise itineraries</a></li>
         <li><a href="../../dates-and-rates/">Galápagos cruises 2027: dates and rates</a></li>
-        <li><a href="../../blog/best-time-to-visit-galapagos/">Best time to visit Galápagos for a cruise</a></li>
+        <li><a href="../../blog/best-time-to-visit-western-galapagos/">When to sail the western Galápagos: wildlife by month</a></li>
+        <li><a href="../../blog/how-to-choose-the-best-galapagos-cruise/">Expedition ship or small yacht? How to choose your Galápagos cruise</a></li>
       </ul>
     </section>
   </main>
@@ -270,6 +274,7 @@ const home = `<!DOCTYPE html>
   <title>Luxury Galápagos Expedition Cruise | M/V Galapagos George</title>
   <meta name="description" content="Prototype of the M/V Galapagos George site, a fictional luxury expedition cruise ship in the Galápagos Islands built for a web and SEO case study.">
   <link rel="canonical" href="${base}/">
+  <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -301,7 +306,8 @@ export function writeAll() {
     'itineraries': 'Galápagos cruise itineraries',
     'dates-and-rates': 'Galápagos cruises 2027: dates and rates',
     'blog': 'Galápagos travel blog',
-    'blog/best-time-to-visit-galapagos': 'Best time to visit Galápagos for a cruise',
+    'blog/best-time-to-visit-western-galapagos': 'When to sail the western Galápagos: wildlife by month',
+    'blog/how-to-choose-the-best-galapagos-cruise': 'Expedition ship or small yacht? How to choose your Galápagos cruise',
   };
   for (const [p, h] of Object.entries(stubs)) {
     const dir = join(out, ...p.split('/'));
@@ -314,6 +320,7 @@ export function writeAll() {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(h)} | M/V Galapagos George</title>
   <meta name="robots" content="noindex, follow">
+  <link rel="icon" type="image/png" href="${up}assets/logo.png">
   <link rel="stylesheet" href="${up}assets/styles.css">
 </head>
 <body>

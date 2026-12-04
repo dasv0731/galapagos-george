@@ -12,7 +12,7 @@ Caso práctico de Desarrollador Web y SEO. **M/V Galapagos George es un barco fi
 | Datos del itinerario y FAQ | `data/itinerary.json` | Un solo origen para lo visible y el JSON-LD: no pueden divergir. En HubSpot equivale a una tabla HubDB o a un módulo con campos repetibles. |
 | Generador | `src/build.mjs` | Genera HTML estático: el itinerario está en el HTML de origen, legible por Google sin ejecutar JS. |
 | Interacción | `docs/assets/itinerary.js` | Mejora progresiva: selector de día, anterior/siguiente, filtro por actividad y enlace directo `#day-N`. Sin JS se ven los 8 días. |
-| Verificador SEO | `src/check.mjs` | 51 comprobaciones: title, meta, canonical, un H1, jerarquía sin saltos, `alt` y dimensiones de imágenes, enlaces internos, JSON-LD (tipos y coherencia FAQ/días con lo visible). |
+| Verificador SEO | `src/check.mjs` | 54 comprobaciones: title, meta, canonical, un H1, jerarquía sin saltos, `alt` y dimensiones de imágenes, enlaces internos, JSON-LD (tipos presentes, FAQ con texto idéntico al visible y mismo número de días). No compara precio visible ni breadcrumb. |
 
 Datos estructurados (`@graph` conectado por `@id`): `Organization`, `WebSite`, `WebPage`, `BreadcrumbList`, `TouristTrip` (con `itinerary` día por día), `Product` + `Offer` y `FAQPage`. Sin `aggregateRating` ni reseñas: no hay reseñas reales que marcar.
 

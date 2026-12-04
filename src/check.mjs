@@ -17,7 +17,7 @@ const text = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#
 const title = text((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '');
 check(title.length >= 30 && title.length <= 60, `title 30-60 car. (tiene ${title.length}): "${title}"`);
 const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
-check(desc.length >= 120 && desc.length <= 160, `meta description 120-160 car. (tiene ${desc.length})`);
+check(desc.length >= 120 && desc.length <= 155, `meta description 120-155 car. (tiene ${desc.length})`);
 
 // URL y canonical
 const pageUrl = data.site.baseUrl + data.page.path;
