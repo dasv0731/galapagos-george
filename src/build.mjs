@@ -40,7 +40,7 @@ export function buildJsonLd(data = d) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': ['Organization', 'TravelAgency'],
+        '@type': 'Organization',
         '@id': ids.org,
         name: data.site.operator,
         url: data.site.operatorUrl,

@@ -14,7 +14,7 @@ Caso práctico de Desarrollador Web y SEO. **M/V Galapagos George es un barco fi
 | Interacción | `docs/assets/itinerary.js` | Mejora progresiva: selector de día, anterior/siguiente, filtro por actividad y enlace directo `#day-N`. Sin JS se ven los 8 días. |
 | Verificador SEO | `src/check.mjs` | 51 comprobaciones: title, meta, canonical, un H1, jerarquía sin saltos, `alt` y dimensiones de imágenes, enlaces internos, JSON-LD (tipos y coherencia FAQ/días con lo visible). |
 
-Datos estructurados (`@graph` conectado por `@id`): `Organization`/`TravelAgency`, `WebSite`, `WebPage`, `BreadcrumbList`, `TouristTrip` (con `itinerary` día por día), `Product` + `Offer` y `FAQPage`. Sin `aggregateRating` ni reseñas: no hay reseñas reales que marcar.
+Datos estructurados (`@graph` conectado por `@id`): `Organization`, `WebSite`, `WebPage`, `BreadcrumbList`, `TouristTrip` (con `itinerary` día por día), `Product` + `Offer` y `FAQPage`. Sin `aggregateRating` ni reseñas: no hay reseñas reales que marcar.
 
 ```bash
 node src/build.mjs   # genera docs/
