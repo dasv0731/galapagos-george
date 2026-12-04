@@ -22,3 +22,8 @@ node src/check.mjs   # verifica; sale con 1 si algo falla
 ```
 
 GitHub Pages sirve la carpeta `docs/` de la rama `main`.
+
+## Evidencia
+
+- Rich Results Test, 4-dic-2026 13:25: 3 elementos válidos, 0 errores (`evidencia/rich-results-test-2026-12-04.jpg`). Google retiró los resultados enriquecidos de FAQ el 7-may-2026, por eso `FAQPage` no aparece ahí; se valida en validator.schema.org (0 errores, 0 advertencias).
+- Lighthouse móvil: Accesibilidad 100, Buenas prácticas 100, SEO 100.
