@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dasv0731.github.io/galapagos-george/sitemap.xml
