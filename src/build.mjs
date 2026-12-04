@@ -44,6 +44,7 @@ export function buildJsonLd(data = d) {
         '@id': ids.org,
         name: data.site.operator,
         url: data.site.operatorUrl,
+        logo: abs('assets/logo.png'),
       },
       { '@type': 'WebSite', '@id': ids.site, url: `${base}/`, name: data.site.name, publisher: { '@id': ids.org } },
       {
